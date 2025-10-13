@@ -21,7 +21,7 @@ Planejo iniciar uma **pós-graduação em Data Science e Analytics** em breve, b
 
 ## 🔹 Estrutura do repositório
 - /data # Bases de teste, CSV, Excel
-- /notebooks # Jupyter notebooks ou scripts Python de análise
+- /python # Jupyter notebooks ou scripts Python de análise
 - /sql # Queries, scripts de ETL e integrações de dados
 - /powerbi # Dashboards PBIX, prints e relatórios
 - /advpl # Scripts ADVPL para integração ou customização
