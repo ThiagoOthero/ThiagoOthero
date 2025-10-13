@@ -20,3 +20,13 @@ Planejo iniciar uma **pós-graduação em Data Science e Analytics** em breve, b
 ---
 
 ## 🔹 Estrutura do repositório
+- /data # Bases de teste, CSV, Excel
+- /notebooks # Jupyter notebooks ou scripts Python de análise
+- /sql # Queries, scripts de ETL e integrações de dados
+- /powerbi # Dashboards PBIX, prints e relatórios
+- /advpl # Scripts ADVPL para integração ou customização
+- /docs # Documentação extra ou prints de projetos
+
+## 🔹 Contato
+LinkedIn: [Thiago Othero](https://www.linkedin.com/in/thiago-othero-600255224/)
+E-mail: thiago.ott39@gmail.com
