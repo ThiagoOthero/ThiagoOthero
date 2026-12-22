@@ -1,32 +1,26 @@
-# Thiago Othero – Data Analytics & Business Intelligence
+![Código T-SQL e um banco de dados](assets/capa.png)
 
-Bem-vindo ao meu GitHub! Aqui você encontrará projetos de **análise de dados, dashboards, automação e integrações** utilizando SQL, Python, Power BI e ADVPL.
+# Thiago Othero
 
----
+Engenheiro de Dados. Trabalho com o caminho do dado inteiro, da integração entre sistemas ao dashboard: data warehouse, ETL, procedures em T-SQL e otimização de consulta. Também desenvolvo aplicações web em .NET e Angular e integrações com TOTVS Protheus.
 
-## 🔹 Sobre mim
-Sou **Analista de TI com foco em Business Intelligence e Data Science**, com experiência em tratamento e análise de dados, automação de processos, integração de sistemas e desenvolvimento de dashboards interativos.  
+Meu código do dia a dia fica em repositórios privados. Aqui ficam os projetos que posso mostrar.
 
-Ferramentas e habilidades principais:  
-- SQL (Oracle, MySQL, PostgreSQL, SQL Server)  
-- Python (Pandas, NumPy, Web Scraping, automação)  
-- Power BI / DAX  
-- ADVPL / TOTVS Protheus  
-- ETL e integração de dados  
-- Excel avançado (Macros e VBA básico)  
+## Projetos
 
-Planejo iniciar uma **pós-graduação em Data Science e Analytics** em breve, buscando aprofundar meus conhecimentos e expandir minhas habilidades técnicas.
+**[dw-vendas](https://github.com/ThiagoOthero/dw-vendas)**: data warehouse de vendas em SQL Server com carga incremental em Python. Junta ERP e CRM, guarda o histórico dos clientes, confere cada pedido com a origem e tem testes no GitHub Actions.
 
----
+**[file_tools](Python/file_tools)**: scripts em Python para juntar PDFs e organizar pastas.
 
-## 🔹 Estrutura do repositório
-- /data # Bases de teste, CSV, Excel
-- /python # Jupyter notebooks ou scripts Python de análise
-- /sql # Queries, scripts de ETL e integrações de dados
-- /powerbi # Dashboards PBIX, prints e relatórios
-- /advpl # Scripts ADVPL para integração ou customização
-- /docs # Documentação extra ou prints de projetos
+## Com o que trabalho
 
-## 🔹 Contato
-LinkedIn: [Thiago Othero](https://www.linkedin.com/in/thiago-othero-600255224/)
-E-mail: thiago.ott39@gmail.com
+| | |
+|---|---|
+| **Dados** | SQL Server, T-SQL, Oracle, PostgreSQL, ETL, data warehouse, Python |
+| **BI** | Power BI, DevExpress Dashboard |
+| **Desenvolvimento** | C#, .NET, Angular, APIs REST |
+| **ERP** | TOTVS Protheus, ADVPL |
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/thiagoothero) · thiago.ott39@gmail.com
