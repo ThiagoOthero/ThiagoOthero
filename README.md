@@ -14,12 +14,10 @@ Meu código do dia a dia fica em repositórios privados. Aqui ficam os projetos 
 
 ## Com o que trabalho
 
-| | |
-|---|---|
-| **Dados** | SQL Server, T-SQL, Oracle, PostgreSQL, ETL, data warehouse, Python |
-| **BI** | Power BI, DevExpress Dashboard |
-| **Desenvolvimento** | C#, .NET, Angular, APIs REST |
-| **ERP** | TOTVS Protheus, ADVPL |
+- **Dados:** SQL Server, T-SQL, Oracle, PostgreSQL, ETL, data warehouse, Python
+- **BI:** Power BI, DevExpress Dashboard
+- **Desenvolvimento:** C#, .NET, Angular, APIs REST
+- **ERP:** TOTVS Protheus, ADVPL
 
 ## Contato
 
