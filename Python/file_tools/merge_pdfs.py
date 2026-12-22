@@ -1,14 +1,12 @@
-import PyPDF2
+"""Junta os PDFs da pasta "arquivos", em ordem alfabética, em "PDF Final.pdf"."""
 import os
 
-merger = PyPDF2.PdfMerger()
+from pypdf import PdfWriter
 
-lista_arquivos = os.listdir("arquivos")
-lista_arquivos.sort()
-print(lista_arquivos)
+final = PdfWriter()
 
-for arquivo in lista_arquivos:
-    if ".pdf" in arquivo:
-        merger.append(f"arquivos/{arquivo}")
+for arquivo in sorted(os.listdir("arquivos")):
+    if arquivo.lower().endswith(".pdf"):
+        final.append(f"arquivos/{arquivo}")
 
-merger.write("PDF Final.pdf")
+final.write("PDF Final.pdf")
