@@ -16,6 +16,13 @@ Data warehouse de vendas em SQL Server com carga incremental em Python. Junta da
 
 [![Dashboard de vendas](https://raw.githubusercontent.com/ThiagoOthero/dw-vendas/main/docs/dashboard.png)](https://thiagoothero.github.io/dw-vendas/)
 
+## Análises em Python
+
+### [analises-dados](https://github.com/ThiagoOthero/analises-dados)
+
+- **[RH](https://github.com/ThiagoOthero/analises-dados/blob/main/rh/turnover.ipynb):** turnover, tempo de permanência e absenteísmo por área.
+- **[Estoque](https://github.com/ThiagoOthero/analises-dados/blob/main/estoque/reposicao.ipynb):** curva ABC/XYZ e ponto de pedido por produto, testado num ano que a regra não tinha visto.
+
 ## Com o que trabalho
 
 | Área | Ferramentas |
