@@ -1,10 +1,12 @@
 ![Uma consulta T-SQL sendo digitada enquanto dados de um ERP e de um CRM viram um gráfico](assets/capa.svg)
 
-# Oi, eu sou o Thiago 👋
+# Thiago Othero
 
-Engenheiro de Dados em São Paulo. Trabalho com o caminho do dado inteiro, da integração entre sistemas ao dashboard. Também desenvolvo aplicações web em .NET e Angular e integrações com TOTVS Protheus.
+**Engenheiro de Dados**
 
-## 📊 Projeto em destaque
+Trabalho com o caminho do dado inteiro, da integração entre sistemas ao dashboard. Também desenvolvo aplicações web em .NET e Angular e integrações com TOTVS Protheus.
+
+## Projeto em destaque
 
 ### [dw-vendas](https://github.com/ThiagoOthero/dw-vendas)
 
@@ -14,7 +16,7 @@ Data warehouse de vendas em SQL Server com carga incremental em Python. Junta da
 
 [![Dashboard de vendas](https://raw.githubusercontent.com/ThiagoOthero/dw-vendas/main/docs/dashboard.png)](https://thiagoothero.github.io/dw-vendas/)
 
-## 🛠️ Com o que trabalho
+## Com o que trabalho
 
 | Área | Ferramentas |
 | --- | --- |
@@ -23,10 +25,10 @@ Data warehouse de vendas em SQL Server com carga incremental em Python. Junta da
 | **Desenvolvimento** | C#, .NET, Angular, APIs REST |
 | **ERP** | TOTVS Protheus, ADVPL |
 
-## 📁 Outros
+## Outros
 
 [file_tools](Python/file_tools): scripts em Python para juntar PDFs e organizar pastas. Meu código do dia a dia fica em repositórios privados.
 
-## 📫 Contato
+## Contato
 
 [LinkedIn](https://www.linkedin.com/in/thiagoothero) ou thiago.ott39@gmail.com
