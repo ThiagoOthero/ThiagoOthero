@@ -34,7 +34,7 @@ Pokédex, montagem de time e batalhas por turnos contra 13 treinadores, em três
 
 **[Jogar agora](https://thiagoothero.github.io/pokedex-batalhas/)**
 
-[![Batalha entre Charizard e Arcanine](https://raw.githubusercontent.com/ThiagoOthero/pokedex-batalhas/main/imagens/batalha.jpg)](https://thiagoothero.github.io/pokedex-batalhas/)
+[![Charizard usa Overheat no Ponyta do Blaine, com um vulcão ao fundo](https://raw.githubusercontent.com/ThiagoOthero/pokedex-batalhas/main/imagens/batalha.jpg)](https://thiagoothero.github.io/pokedex-batalhas/)
 
 ## Com o que trabalho
 
