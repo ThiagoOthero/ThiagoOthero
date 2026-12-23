@@ -30,7 +30,7 @@ Data warehouse de vendas em SQL Server com carga incremental em Python. Junta da
 
 ### [pokedex-batalhas](https://github.com/ThiagoOthero/pokedex-batalhas)
 
-Pokédex, montagem de time e batalhas por turnos contra 13 treinadores, em três dificuldades. Os dados vêm da PokéAPI por um ETL em Python.
+Pokédex, montagem de time e batalhas por turnos contra 13 treinadores, em quatro dificuldades. Os dados vêm da PokéAPI por um ETL em Python.
 
 **[Jogar agora](https://thiagoothero.github.io/pokedex-batalhas/)**
 
