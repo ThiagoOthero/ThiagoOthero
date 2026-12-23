@@ -16,12 +16,25 @@ Data warehouse de vendas em SQL Server com carga incremental em Python. Junta da
 
 [![Dashboard de vendas](https://raw.githubusercontent.com/ThiagoOthero/dw-vendas/main/docs/dashboard.png)](https://thiagoothero.github.io/dw-vendas/)
 
-## Análises em Python
+## Análises e painéis
 
 ### [analises-dados](https://github.com/ThiagoOthero/analises-dados)
 
 - **[RH](https://github.com/ThiagoOthero/analises-dados/blob/main/rh/turnover.ipynb):** turnover, tempo de permanência e absenteísmo por área.
 - **[Estoque](https://github.com/ThiagoOthero/analises-dados/blob/main/estoque/reposicao.ipynb):** curva ABC/XYZ e ponto de pedido por produto, testado num ano que a regra não tinha visto.
+- **[Power BI](https://github.com/ThiagoOthero/analises-dados/tree/main/powerbi):** painéis de RH e de estoque, com as medidas DAX abertas para leitura.
+
+[![Painel de estoque em Power BI](https://raw.githubusercontent.com/ThiagoOthero/analises-dados/main/docs/painel_estoque.png)](https://github.com/ThiagoOthero/analises-dados/tree/main/powerbi)
+
+## Pokédex e batalhas
+
+### [pokedex-batalhas](https://github.com/ThiagoOthero/pokedex-batalhas)
+
+Pokédex, montagem de time e batalhas por turnos contra 13 treinadores, em três dificuldades. Os dados vêm da PokéAPI por um ETL em Python.
+
+**[Jogar agora](https://thiagoothero.github.io/pokedex-batalhas/)**
+
+[![Batalha entre Charizard e Arcanine](https://raw.githubusercontent.com/ThiagoOthero/pokedex-batalhas/main/imagens/batalha.jpg)](https://thiagoothero.github.io/pokedex-batalhas/)
 
 ## Com o que trabalho
 
